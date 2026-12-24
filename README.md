@@ -6,7 +6,7 @@
 **公開URL**: https://fitness-app-silk-delta.vercel.app
 （利用にはアカウント登録・ログインが必要です）
 
-<img width="945" height="1861" alt="image" src="https://github.com/user-attachments/assets/03f66d5c-422f-4d0e-8b43-9508980ea63d" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/03f66d5c-422f-4d0e-8b43-9508980ea63d" />
 
 
 ## 主な機能
