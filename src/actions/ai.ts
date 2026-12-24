@@ -73,7 +73,14 @@ ${historyText}
 
 // 2. チャット形式での追加質問対応
 export async function sendChatToAI(messages: { role: 'user' | 'model'; text: string }[]) {
+  const supabase = await createClient();
+  const { data: { user }, error: userError } = await supabase.auth.getUser();
+  if (userError || !user) {
+    return 'ログインしていないため、アドバイスを生成できません。';
+  }
+  
   try {
+    
     // 過去のメッセージ履歴をGeminiの形式に変換
     const formattedHistory = messages.map(msg => ({
       role: msg.role === 'user' ? 'user' : 'model',
