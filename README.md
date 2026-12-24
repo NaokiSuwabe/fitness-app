@@ -6,7 +6,7 @@
 **公開URL**: https://fitness-app-silk-delta.vercel.app
 （利用にはアカウント登録・ログインが必要です）
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/03f66d5c-422f-4d0e-8b43-9508980ea63d" />
+<img width="400" alt="screenshot" src="https://github.com/user-attachments/assets/03f66d5c-422f-4d0e-8b43-9508980ea63d" />
 
 
 ## 主な機能
@@ -44,7 +44,7 @@ Supabaseはデータベースと認証がまとめて用意されているため
 
 ```bash
 npm install
-cp .env.example .env.local   # Supabase と AI API のキーを設定
+cp .env.example .env.local   # Supabase と Gemini API のキーを設定
 npm run dev
 ```
 
